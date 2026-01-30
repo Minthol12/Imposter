@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Outlier</title>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- JOIN / CREATE SCREEN -->
+  <section class="screen active" id="join-screen">
+    <h1 class="title">Outlier</h1>
+    <p class="subtitle">Everyone knows something. Just not the same thing.</p>
+
+    <input
+      type="text"
+      id="name-input"
+      placeholder="Your name"
+      autocomplete="off"
+    />
+
+    <input
+      type="text"
+      id="room-input"
+      placeholder="Room code"
+      autocomplete="off"
+    />
+
+    <button id="join-btn">Join Game</button>
+    <button id="create-btn" class="secondary">Create Room</button>
+  </section>
+
+  <!-- INFO SCREEN -->
+  <section class="screen" id="info-screen">
+    <h2>Your Info</h2>
+
+    <div class="card">
+      <span class="label">Category</span>
+      <p id="category-text">Everyday situations</p>
+    </div>
+
+    <div class="card">
+      <span class="label">What you know</span>
+      <p id="info-text">Something related to time.</p>
+    </div>
+
+    <button id="info-continue-btn">Continue</button>
+  </section>
+
+  <!-- ANSWER SCREEN -->
+  <section class="screen" id="answer-screen">
+    <h2>Respond</h2>
+    <p class="hint">Write one sentence related to the topic.</p>
+
+    <textarea
+      id="answer-input"
+      placeholder="Type your sentence here..."
+      maxlength="200"
+    ></textarea>
+
+    <button id="submit-answer-btn">Submit</button>
+  </section>
+
+  <!-- DISCUSSION SCREEN -->
+  <section class="screen" id="discussion-screen">
+    <h2>Responses</h2>
+
+    <div id="responses-container">
+      <!-- Responses injected here -->
+    </div>
+
+    <p class="hint">Talk it out. Vote when ready.</p>
+    <button id="to-vote-btn">Vote</button>
+  </section>
+
+  <!-- VOTE SCREEN -->
+  <section class="screen" id="vote-screen">
+    <h2>Who didn’t quite fit?</h2>
+
+    <div id="vote-container">
+      <!-- Player buttons injected here -->
+    </div>
+  </section>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>

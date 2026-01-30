@@ -1,0 +1,158 @@
+/* ===== Reset & Base ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0f1220, #1a1f3a);
+  color: #f2f2f2;
+}
+
+/* ===== Screen Layout ===== */
+.screen {
+  display: none;
+  width: 100%;
+  max-width: 650px;
+  padding: 30px;
+  text-align: center;
+}
+
+.screen.active {
+  display: block;
+}
+
+/* ===== Headings ===== */
+.title {
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+  background: linear-gradient(90deg, #4f7cff, #9dc8ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.subtitle {
+  font-size: 1.05rem;
+  opacity: 0.75;
+  margin-bottom: 24px;
+}
+
+h2 {
+  margin-top: 0;
+  font-size: 1.7rem;
+}
+
+/* ===== Labels & hints ===== */
+.label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  opacity: 0.6;
+  letter-spacing: 0.05em;
+}
+
+.hint {
+  font-size: 0.85rem;
+  opacity: 0.6;
+  margin-top: 12px;
+}
+
+/* ===== Inputs ===== */
+input,
+textarea {
+  width: 100%;
+  background: #2a2d45;
+  color: #f2f2f2;
+  border: none;
+  border-radius: 12px;
+  padding: 14px;
+  font-size: 1rem;
+  margin-bottom: 14px;
+  box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.4);
+}
+
+textarea {
+  resize: none;
+  height: 90px;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #9da1c7;
+}
+
+/* ===== Buttons ===== */
+button {
+  width: 100%;
+  background: linear-gradient(90deg, #4f7cff, #7aaaff);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 14px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: transform 0.07s ease, background 0.2s ease;
+}
+
+button:hover {
+  background: linear-gradient(90deg, #5a85ff, #a0c0ff);
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+button.secondary {
+  background: #1e2138;
+}
+
+button.secondary:hover {
+  background: #2b2f50;
+}
+
+/* ===== Cards ===== */
+.card {
+  background: #1f2342;
+  border-radius: 14px;
+  padding: 18px;
+  margin-bottom: 16px;
+  transition: transform 0.15s ease, background 0.2s ease;
+  cursor: default;
+}
+
+.card:hover {
+  transform: scale(1.02);
+  background: #2b2f50;
+}
+
+/* ===== Responses & vote buttons ===== */
+#responses-container .card,
+#vote-container button {
+  margin-bottom: 12px;
+}
+
+#vote-container button {
+  background: #1a1d33;
+  border: 2px solid transparent;
+}
+
+#vote-container button:hover {
+  border-color: #4f7cff;
+  background: #1f2342;
+}
+
+/* ===== Small screens ===== */
+@media (max-width: 600px) {
+  .screen {
+    padding: 20px;
+  }
+  .title {
+    font-size: 2.4rem;
+  }
+}
